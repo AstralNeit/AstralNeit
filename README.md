@@ -1,7 +1,7 @@
 ### Senior Developer
 
 - React / React Native / Vue / Angular / Next.js / Nuxt.js
-- Django(Python) / Laravel(PHP) / .NET(C#) / StringBoot(Java)
+- Django(Python) / Laravel(PHP) / .NET(C#) / SpringBoot(Java)
 - Node.js / Nest.js / GoLang
 - TypeScript, Javascript, Bootstrap, TailWind
 - AWS / Docker / Kubernetes / Linux / Nginx
